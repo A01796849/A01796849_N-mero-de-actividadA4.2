@@ -1,0 +1,13 @@
+Resultados de Estadística Descriptiva (Poblacional)
+======================================================
+Cantidad (válidos): 12
+Elementos inválidos ignorados: 1
+
+Media: 56.666666666666664
+Mediana: 55.0
+Moda(s): 20.0 (frecuencia: 2)
+
+Varianza poblacional: 1038.888888888889
+Desv. estándar poblacional: 32.231799343022864
+
+Tiempo transcurrido (s): 0.000355

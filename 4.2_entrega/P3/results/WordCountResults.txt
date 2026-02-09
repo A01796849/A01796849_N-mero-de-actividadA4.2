@@ -1,0 +1,12 @@
+Word Count Results
+==================
+Distinct words: 3
+Invalid tokens skipped: 2
+
+Word	Frequency
+------------------
+mundo	3
+hola	2
+adiós	1
+
+Elapsed time (s): 0.000475

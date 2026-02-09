@@ -1,0 +1,14 @@
+Conversion Results (Binary / Hexadecimal)
+============================================
+Count (valid): 5
+Invalid items skipped: 1
+
+Decimal	Binary	Hex
+--------------------------------------------
+10	1010	A
+15	1111	F
+16	10000	10
+31	11111	1F
+-5	-101	-5
+
+Elapsed time (s): 0.000559

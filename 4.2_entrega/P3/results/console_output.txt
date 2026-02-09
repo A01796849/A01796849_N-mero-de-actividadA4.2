@@ -1,0 +1,17 @@
+Word Count Results
+==================
+Distinct words: 3
+Invalid tokens skipped: 2
+
+Word	Frequency
+------------------
+mundo	3
+hola	2
+adiós	1
+
+Elapsed time (s): 0.000475
+
+
+STDERR:
+[DatoInválido] línea 2: token '123' ignorado (sin letras).
+[DatoInválido] línea 2: token '---' ignorado (vacío).
